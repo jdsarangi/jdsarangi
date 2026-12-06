@@ -13,7 +13,12 @@ A brief description of your project goes here. Explain what it does and why itâ€
 - [License](#license)
 
 ---
-
+## Github Stats  
+<div align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=jdsarangi&show_icons=true&theme=tokyonight" />
+  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=jdsarangi&theme=tokyonight" />
+</div>
+---
 ## About
 Describe your project in detail.  
 Example:  
